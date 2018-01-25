@@ -2,7 +2,7 @@
 * Launch Ubuntu 16.04 LTS
 * Clone the ComplianceBlock repository with commands: 
 * * `cd ~`
-* * `git clone https://github.com/bradree13/ComplianceBlock.git`
+* * `git clone https://github.com/VerimatrixGen1/DemoBlockchain.git`
 
 # Geth Installation
 * `sudo apt-get install software-properties-common`
