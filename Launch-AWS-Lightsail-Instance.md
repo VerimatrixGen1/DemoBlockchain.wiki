@@ -4,4 +4,4 @@
 
 ![](DemoBlockchain/Wiki/Images/AWS Lightsail Create1.png)
 
-[[https://github.com/VerimatrixGen1/DemoBlockchain/Wiki/Images/AWS Lightsail Create1.png]]
+[[https://github.com/VerimatrixGen1/DemoBlockchain/blob/master/Wiki/Images/AWS%20Lightsail%20Create1.png]]
