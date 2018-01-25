@@ -2,3 +2,4 @@
 2. Go to create instance.
 3. Select Region
 
+![](DemoBlockchain/Wiki/Images/AWS Lightsail Create1.png)
