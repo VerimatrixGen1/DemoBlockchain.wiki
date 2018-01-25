@@ -12,10 +12,13 @@
 6. From instance dashboard, wait for instance to be in running state.
 
 7. Select Manage
+[[https://github.com/VerimatrixGen1/DemoBlockchain/blob/master/Wiki/Images/AWS%20Lightsail%20Create4.png]]
 
 8. Select Account page
+[[https://github.com/VerimatrixGen1/DemoBlockchain/blob/master/Wiki/Images/AWS%20Lightsail%20Create5.png]]
 
 9. Download Keypair
+[[https://github.com/VerimatrixGen1/DemoBlockchain/blob/master/Wiki/Images/AWS%20Lightsail%20Create6.png]]
 
 10. Go back to Manage screen, and select Networking.
 
