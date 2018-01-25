@@ -14,14 +14,14 @@
 * * Enable UDP port 30301
 
 # Geth Configuration
-* `cd ~/ComplianceBlock`
+* `cd ~/DemoBlockchain`
 * Load Genesis Block
 * * `./InitGeth.sh`
 * Create Account
 * * `geth account new -datadir "./GethData"` 
 * Start Miner
 * * Open new terminal
-* * `cd ~/ComplianceBlock`
+* * `cd ~/DemoBlockchain`
 * * `./StartMiner`
 * * After several seconds "Commit new mining work" should appear
 * From original terminal verify the miner is running
