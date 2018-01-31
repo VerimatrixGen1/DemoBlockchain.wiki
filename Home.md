@@ -4,7 +4,7 @@ Following the instructions in this wiki along with the code from the DemoBlockch
 * Launch a cloud computer
 * * Amazon Lightsail
 * * Google Cloud Computer
-* Launch a private Ethereum blockchain [Geth Installation]
+* Launch a private Ethereum blockchain [[Geth Installation]]
 * Install Solidity compiler
 * Build and deploy a simple contract
 
