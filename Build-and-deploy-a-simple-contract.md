@@ -17,7 +17,7 @@
 * `loadScript("Alias.js")`
 * `personal.unlockAccount(ContractOwner)`
 * Enter passphrase
-* loadScript("./SimpleStorage/LaunchSimpleStorage.js")
+* `loadScript("./SimpleStorage/LaunchSimpleStorage.js")`
 * Wait for transaction, which may take up to 40 seconds
 * Modify Alias.js to save SimpleStorageAddress
 * * var SimpleStorageAddress = "0x*****"
