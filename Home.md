@@ -6,6 +6,6 @@ Following the instructions in this wiki along with the code from the DemoBlockch
 * * Google Cloud Computer
 * [[Launch a private Ethereum blockchain and Geth Installation]]
 * [[Install Solidity Compiler]]
-* Build and deploy a simple contract
+* [[Build and deploy a simple contract]]
 
 
