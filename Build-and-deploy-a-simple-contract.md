@@ -7,42 +7,42 @@
 * Start a miner
 
 # Compile Contract
-* cd ~/ComplianceBlock/SimpleStorage
-* ./Compile.sh
+* `cd ~/Demo/SimpleStorage
+* `./Compile.sh`
 * * Verify SimpleStorage.js was created
 
 # Launch and Test Contract
-* cd ~/ComplianceBlock
-* ./AttachGeth.sh
-* loadScript("Alias.js")
-* personal.unlockAccount(ContractOwner)
+* `cd ~/DemoBlockchain`
+* `./AttachGeth.sh`
+* `loadScript("Alias.js")`
+* `personal.unlockAccount(ContractOwner)`
 * Enter passphrase
 * loadScript("./SimpleStorage/LaunchSimpleStorage.js")
 * Wait for transaction, which may take up to 40 seconds
 * Modify Alias.js to save SimpleStorageAddress
 * * var SimpleStorageAddress = "0x*****"
-* SimpleStorage.get()
+* `SimpleStorage.get()`
 * * result should be 0
-* SimpleStorage.set(1,{from:ContractOwner,gas:470000})
-* eth.pendingTransactions
+* `SimpleStorage.set(1,{from:ContractOwner,gas:470000})`
+* `eth.pendingTransactions`
 * * Wait until pending transaction list is empty
-* SimpleStorage.get()
+* `SimpleStorage.get()`
 * * result should be 1
 
 # Load and Test Contract
 * DO NOT FORGET: Modify Alias.js such that SimpleStorageAddress is up to date
-* cd ~/ComplianceBlock
-* ./AttachGeth.sh
-* loadScript("Alias.js")
-* personal.unlockAccount(ContractOwner)
+* `cd ~/ComplianceBlock`
+* `./AttachGeth.sh`
+* `loadScript("Alias.js")`
+* `personal.unlockAccount(ContractOwner)`
 * Enter passphrase
 * loadScript("./SimpleStorage/LoadSimpleStorage.js")
 * SimpleStorage.get()
 * * result should be 1 (Set to 1 in testing after contract launch)
-* SimpleStorage.set(2,{from:ContractOwner,gas:470000})
-* eth.pendingTransactions
+* `SimpleStorage.set(2,{from:ContractOwner,gas:470000})`
+* `eth.pendingTransactions`
 * * Wait until pending transaction list is empty
-* SimpleStorage.get()
+* `SimpleStorage.get()`
 * * Result should be 2
 
 
