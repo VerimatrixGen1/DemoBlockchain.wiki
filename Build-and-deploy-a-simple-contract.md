@@ -7,7 +7,7 @@
 * Start a miner
 
 # Compile Contract
-* `cd ~/Demo/SimpleStorage
+* `cd ~/Demo/SimpleStorage`
 * `./Compile.sh`
 * * Verify SimpleStorage.js was created
 
