@@ -1,6 +1,8 @@
 # Welcome to the DemoBlockchain wiki!
 
-Following the instructions in this wiki along with the code from the DemoBlockchain repository, you will be able to:
+The following instructions describe the steps required to start a private Ethereum blockchain, install the tools needed to build and interact with smart contracts, and how to build a simple contract.
+
+
 * Launch a cloud computer (Recommend either AWS or Google, but any Ubuntu LTS image should work)
 * * [[Launch AWS Lightsail Instance]]
 * * [[Launch Google Cloud Compute]]
