@@ -13,8 +13,9 @@
 by starting with the [rules page](https://console.cloud.google.com/networking/firewalls/list) 
 * select _"add rule"_
 * open ports, specifying `tcp:30303;udp:30301` in the rules field
-* ingress and egress ???  (egress in different tab) 
 * select _"allow all source IP ranges"_  using `0.0.0.0/32`
+* create one rule for ingress and one for egress (radio button)
+* [CREATE]
 
 5. open ssh window in browser to get access 
 You wont’ be logged in as root but need root access in order to install git and clone the repository 
@@ -25,9 +26,7 @@ You wont’ be logged in as root but need root access in order to install git an
 * `apt-get install git` 
 
 # For follwing the Install Wiki Instructions 
-* proceed with other commands as in [install wiki](https://github.com/bradree13/ComplianceBlock/wiki/Geth-Installation) starting with: 
-* `git clone https://github.com/bradree13/ComplianceBlock.git`
+* proceed with other commands as in [install wiki](https://github.com/VerimatrixGen1/DemoBlockchain/wiki/Launch-a-private-Ethereum-blockchain-and-Geth-Installation) 
 
-create a password 
 * to create another window you’ll go to console and select SSH again. 
 * to start miner change to su again using sudo su 
