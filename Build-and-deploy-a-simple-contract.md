@@ -1,5 +1,5 @@
 # Prerequisites
-* Clone ComplainceBlock Repo
+* Clone DemoBlock Repo
 * Install Geth
 * Install Solc
 * Modify Alias.js to include the account number for the contract owner
