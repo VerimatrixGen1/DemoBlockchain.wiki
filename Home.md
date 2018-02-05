@@ -6,7 +6,8 @@ The Compliance blockchain uses device supplied information to retrieve complianc
 
 The following diagram shows multiple compliance contracts, along with manufacturer assertions, and how each of the data fields connect together.  For tables in which the output loops back to the same table, this represents a data row, which can reference another data row in the same table.
 
-![](DemoBlockchain/Wiki/Images/Compliance Tables.png)
+[[https://github.com/VerimatrixGen1/DemoBlockchain/blob/master/Wiki/Images/AWS%20Lightsail%20Create2.png]]
+
 
 
 
