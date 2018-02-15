@@ -21,7 +21,6 @@ by starting with the [rules page](https://console.cloud.google.com/networking/fi
 * You wont’ be logged in as root but need root access in order to install git and clone the repository 
 
 6.  Install git  - change to super user first (in order to install) 
-* `sudo passwd`
 * `sudo su`
 * `apt-get install git` 
 
