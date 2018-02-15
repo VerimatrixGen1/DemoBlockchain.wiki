@@ -5,5 +5,9 @@ Alternative instructions to copy preconfigured VM image including steps applied 
 * [[Install Solidity Compiler]] _installed_
 * [[Build and deploy a simple contract]] _not included_
 
+So this image has
+* Cloned DemoBlock Repo
+* Installed Geth + Ethereum 
+* Installed Solc
 
 -- to be completed with VM access instructions
