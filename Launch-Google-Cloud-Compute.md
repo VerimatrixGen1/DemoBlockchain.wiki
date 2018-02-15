@@ -6,7 +6,7 @@
 4. Create Instance 
 * Select higher processing tier for faster install and reduce later (with reboot) for cheaper operation
 * For boot disc change to choose required OS (Ubuntu 16.04 LTS)  
-* Allow http / https traffic **BRtoConfirm**
+* Allow http / https traffic [**to be confirmed ... **]
 5. Set up the firewall rules as in [[Geth Installation]] by:
 * See [google's description on how to use the firewall rules](https://cloud.google.com/vpc/docs/using-firewalls) and  [firewall rule configuration in google compute](https://cloud.google.com/vpc/docs/firewalls)
 
@@ -17,8 +17,8 @@ by starting with the [rules page](https://console.cloud.google.com/networking/fi
 * create one rule for ingress and one for egress (radio button)
 * [CREATE]
 
-5. open ssh window in browser to get access 
-You wont’ be logged in as root but need root access in order to install git and clone the repository 
+5. Open ssh window in browser to get access 
+* You wont’ be logged in as root but need root access in order to install git and clone the repository 
 
 6.  Install git  - change to super user first (in order to install) 
 * `sudo passwd`
