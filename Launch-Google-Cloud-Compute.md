@@ -24,8 +24,7 @@ by starting with the [rules page](https://console.cloud.google.com/networking/fi
 * `sudo su`
 * `apt-get install git` 
 
-# For follwing the Install Wiki Instructions 
-* proceed with other commands as in [install wiki](https://github.com/VerimatrixGen1/DemoBlockchain/wiki/Launch-a-private-Ethereum-blockchain-and-Geth-Installation) 
+* you are done. Just  proceed with other commands as in [install wiki](https://github.com/VerimatrixGen1/DemoBlockchain/wiki/Launch-a-private-Ethereum-blockchain-and-Geth-Installation) 
 
 * to create another window you’ll go to console and select SSH again. 
 * to start miner change to su again using sudo su 
