@@ -11,3 +11,6 @@ So this image has
 * Installed Solc
 
 -- to be completed with VM access instructions
+
+following instructions fro export as described in: 
+https://medium.com/google-cloud/how-to-move-a-vm-instance-between-projects-on-google-cloud-platform-39d1690c73a 
