@@ -9,7 +9,7 @@
 * `sudo add-apt-repository -y ppa:ethereum/ethereum`
 * `sudo apt-get update`
 * `sudo apt-get install ethereum`
-* Configure Firewall
+* Configure Firewall (if not already done) 
 * * Enable TCP port 30303
 * * Enable UDP port 30301
 
