@@ -22,7 +22,7 @@
 * Start Miner
 * * Open new terminal
 * * `cd ~/DemoBlockchain`
-* * `./StartMiner`
+* * `./StartMiner.sh`
 * * After several seconds "Commit new mining work" should appear
 * From original terminal verify the miner is running
 * * `ps -ef` should have an entry starting with _geth --mine ..._
